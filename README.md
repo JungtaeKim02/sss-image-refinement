@@ -156,9 +156,8 @@ The images remain under the terms of their original datasets; please check each 
 ```bibtex
 @misc{cleaningsss2026,
   title  = {Cleaning Side-Scan Sonar: Unsupervised Contamination Detection and Restoration for Side-Scan Sonar},
-  author = {김정태 and 송준한 and 이도연},
+  author = {JungtaeKim},
   year   = {2026},
-  note   = {Machine Learning 2026 Fall, term project},
   url    = {https://github.com/JungtaeKim02/sss-image-refinement}
 }
 ```
