@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning Side-Scan Sonar</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%226%22 fill=%22%231f77b4%22/%3E%3C/svg%3E">
+<meta name="description" content="Unsupervised contamination detection and restoration for side-scan sonar images.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="static/style.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-delaunay@6.0.4/dist/d3-delaunay.min.js" defer></script>
+<script src="static/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="mark"><canvas id="wordmark" aria-label="Cleaning SSS"></canvas></div>
+  <nav class="bar">
+    <a class="brand" href="#">Cleaning SSS</a>
+    <div class="tabs">
+      <a href="#overview">Overview</a>
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#details">Details</a>
+      <a href="#data">Data</a>
+      <a href="https://github.com/JungtaeKim02/sss-image-refinement">Code</a>
+      <a href="#cite">Cite</a>
+    </div>
+    <span class="org">ML 2026 Fall · term project</span>
+  </nav>
+</header>
+
+<main>
+  <section class="intro">
+    <h1>Cleaning Side-Scan Sonar</h1>
+    <p class="subtitle">Unsupervised Contamination Detection and Restoration for Side-Scan Sonar</p>
+    <p class="authors">김정태 · 송준한 · 이도연<br><span>Team Cleaner · Machine Learning 2026 Fall, term project</span></p>
+    <p class="refs">[<a href="https://github.com/JungtaeKim02/sss-image-refinement">Code</a>] · [<a href="#data">Data</a>] · [<a href="#cite">Cite</a>]</p>
+    <p class="lede">Public side-scan sonar (SSS) images often carry overlays burnt into the pixels: captions, arrows, UI
+      panels, scale bars. Without a single contamination label, we <b>detect</b> them, <b>restore</b> the sonar underneath,
+      and <b>segment</b> target masks out of the cleaned boxes for synthesis.</p>
+    <div class="keys">
+      <div><b>1,552 / 7,742</b><span>public SSS images contaminated (20 %)</span></div>
+      <div><b>0.896 · 0.045</b><span>recall · false alarm on 14 hand-labelled images</span></div>
+      <div><b>0.218 → 0.383</b><span>ship detection mAP50, contaminated → cleaned + synthesis</span></div>
+    </div>
+  </section>
+
+  <section id="overview" class="wide">
+    <h2 class="center">Overview</h2>
+    <figure class="figimg narrow"><img src="figures/system.png" alt="system overview: detection, restoration, segmentation" loading="lazy"></figure>
+    <div class="three-q">
+      <div class="card q"><b>① Detection</b><span>Which pixels are not sonar?</span><p>Anomaly detection against two normal
+        models: clean-sonar texture (GMM, learned once) and the image's own colours (DBSCAN, per image).</p></div>
+      <div class="card q"><b>② Restoration</b><span>What sonar is hidden there?</span><p>Exemplar inpainting from the
+        image's own patches, chosen and checked by the same texture model.</p></div>
+      <div class="card q"><b>③ Segmentation</b><span>Which part is the target?</span><p>A seabed GMM per box; what it
+        cannot explain is the target (strong echo) or its shadow (no echo).</p></div>
+    </div>
+  </section>
+
+  <section id="method" class="wide">
+    <h2 class="center">① Detection · 1-1 Texture anomaly</h2>
+    <p class="sub center">Sonar is speckle; overlays are flat, straight or glyph-like. A GMM of clean-sonar texture
+      (14 features per pixel) scores every pixel; high scores are anomalies.</p>
+    <div class="eq">$$s(\mathbf x)=-\log\sum_{k=1}^{32}\pi_k\,\mathcal N(\mathbf x\mid\boldsymbol\mu_k,\boldsymbol\Sigma_k),
+      \qquad M_{\text{tex}}=\mathrm{widen}_{2}\big(\mathrm{drop}_{&lt;32}[\,s>T\,]\setminus B\big),\quad T=14.14$$</div>
+    <div class="picker" id="t-pick" role="listbox" aria-label="showcase images"></div>
+    <div class="card fig">
+      <div class="cols two">
+        <div class="col">
+          <h4 class="ttl" id="t-t0">Image</h4>
+          <canvas id="t-img" class="cv"></canvas>
+          <p class="cap" id="t-c0"></p>
+        </div>
+        <div class="col">
+          <h4 class="ttl blue" id="t-t1">Texture features</h4>
+          <canvas id="t-space" class="cv" aria-label="feature space"></canvas>
+          <p class="cap axes">x <select id="t-ax" aria-label="x feature"></select> · y <select id="t-ay" aria-label="y feature"></select></p>
+        </div>
+      </div>
+      <div class="player" id="t-player"></div>
+      <canvas id="t-fly" class="fly" aria-hidden="true"></canvas>
+    </div>
+    <p class="figcap" id="t-text"></p>
+  </section>
+
+  <section id="step12" class="wide">
+    <h2 class="center">① Detection · 1-2 Colour anomaly</h2>
+    <p class="sub center">One colour map paints the sonar, so its colours form one connected trail in RGB. DBSCAN on the
+      distinct colours of the pixels 1-1 left finds it; every other colour is contamination. Drag the right panel to
+      turn the view.</p>
+    <div class="eq">$$\mathcal S=C_{\max}\cup C_{\text{dark}},\qquad M_{\text{col}}=\mathrm{widen}_{2}\big(\mathrm{drop}_{&lt;32}[\,c(p)\notin\mathcal S\,]\big),
+      \qquad M=M_{\text{tex}}\cup M_{\text{col}}$$
+      $$\text{box check:}\quad \frac{|M\cap B|}{|B|}\ge 0.2\;\Rightarrow\; M_{\text{col}}\leftarrow M_{\text{col}}\setminus B$$</div>
+    <div class="picker" id="c-pick" role="listbox" aria-label="showcase images"></div>
+    <div class="card fig">
+      <div class="cols two">
+        <div class="col">
+          <h4 class="ttl">Image</h4>
+          <canvas id="c-img" class="cv"></canvas>
+          <p class="cap" id="c-c0"></p>
+        </div>
+        <div class="col">
+          <h4 class="ttl blue" id="c-t1">RGB space</h4>
+          <canvas id="c-space" class="cv grab" aria-label="RGB space, drag to rotate"></canvas>
+          <p class="cap">drag to turn the view · double-click to reset</p>
+        </div>
+      </div>
+      <div class="player" id="c-player"></div>
+      <canvas id="c-fly" class="fly" aria-hidden="true"></canvas>
+    </div>
+    <p class="figcap" id="c-text"></p>
+  </section>
+
+  <section id="step2" class="wide">
+    <h2 class="center">② Restoration</h2>
+    <p class="sub center">The true sonar under an overlay is unknown and not needed: the fill only has to look like this
+      image's own sonar. Border strips that are mostly mask are cropped; holes are filled patch by patch (9 × 9) from
+      the image's clean patches; the detector re-checks the result and still-flagged pixels are filled again.</p>
+    <div class="eq">$$q^\star=\arg\min_{q\in\mathcal Q}\;\frac{1}{|\Omega_p|}\sum_{\Omega_p}\lVert I_q-I_p\rVert^2
+      +0.02\,(x_q-x_p)^2+10^{-3}\Big(\frac{\bar s_q}{T}\Big)^2$$</div>
+    <p class="eqnote">\(\Omega_p\): known pixels of the window at \(p\) · \(x\): column / width · \(\bar s_q\): mean
+      texture score of patch \(q\) · \(\mathcal Q\): 18,000 random clean patches of the same image</p>
+    <div class="picker" id="r-pick" role="listbox" aria-label="showcase images"></div>
+    <div class="card fig">
+      <div class="cols two">
+        <div class="col"><h4 class="ttl">Image</h4><canvas id="r-img" class="cv"></canvas><p class="cap" id="r-c0"></p></div>
+        <div class="col"><h4 class="ttl blue" id="r-t1">Close-up</h4><canvas id="r-zoom" class="cv"></canvas><p class="cap" id="r-c1"></p></div>
+      </div>
+      <div class="player" id="r-player"></div>
+    </div>
+    <p class="figcap" id="r-text"></p>
+  </section>
+
+  <section id="step3" class="wide">
+    <h2 class="center">③ Segmentation</h2>
+    <p class="sub center">No mask labels exist, so the seabed around each box is modelled; whatever inside the box it
+      cannot explain is the target (brighter) or its shadow (darker).</p>
+    <div class="eq">$$\ell(\mathbf y)=\log\sum_{j=1}^{2}\pi_j\,\mathcal N(\mathbf y\mid\boldsymbol\mu_j,\boldsymbol\Sigma_j),
+      \quad \mathbf y=\big(G_{1}*a,\ \mathrm{std}_{5\times5}(a)\big),\qquad
+      \text{not seabed}=\{\,\ell&lt;P_{2}(\ell_{\text{ring}})\,\}$$</div>
+    <p class="eqnote">\(a\): echo strength (position on the image's colour curve) · GMM fitted on the ring outside the box ·
+      target / shadow: not seabed and above / below the seabed median</p>
+    <div class="picker" id="s-pick" role="listbox" aria-label="showcase images"></div>
+    <div class="card fig">
+      <div class="cols two">
+        <div class="col"><h4 class="ttl" id="s-t0">Image</h4><canvas id="s-img" class="cv"></canvas><p class="cap" id="s-c0"></p></div>
+        <div class="col"><h4 class="ttl blue" id="s-t1">Seabed feature space</h4><canvas id="s-space" class="cv"></canvas><p class="cap" id="s-c1"></p></div>
+      </div>
+      <div class="player" id="s-player"></div>
+    </div>
+    <p class="figcap" id="s-text"></p>
+  </section>
+
+  <section id="synth" class="wide">
+    <h2 class="center">Synthesis · target + shadow on new seabed</h2>
+    <p class="sub center">The segmented target and shadow are pasted onto empty AI4Shipwrecks seabed tiles, with position,
+      scale (× 0.75–1.25) and brightness matched to the local seabed. Pasting the whole box instead carries its seabed,
+      frame and overlays along.</p>
+    <div class="eq">$$I=\alpha\,\hat T+(1-\alpha)\,I_{\text{tile}}$$</div>
+    <div class="picker" id="y-pick" role="listbox" aria-label="targets"></div>
+    <div class="card fig">
+      <div class="seg-row">
+        <span class="seg-lab">pasted</span>
+        <div class="seg" role="radiogroup" aria-label="what is pasted" id="y-mode">
+          <button type="button" role="radio" aria-checked="false" data-m="bg">nothing (background)</button>
+          <button type="button" role="radio" aria-checked="false" data-m="raw">box as is</button>
+          <button type="button" role="radio" aria-checked="true" data-m="ours">target + shadow (ours)</button>
+        </div>
+        <canvas id="y-matte" class="matte" aria-label="the cut-out target"></canvas>
+      </div>
+      <div class="cols three" id="y-cols"></div>
+      <p class="cap center" id="y-cap"></p>
+    </div>
+  </section>
+
+  <section id="results" class="wide">
+    <h2 class="center">Results</h2>
+    <p class="sub center">Three levels: the normal model (①), the detector (②), and the training data it produces (③).</p>
+
+    <h3 class="center">① Normal model: does it separate sonar from contamination?</h3>
+    <figure class="figimg"><img src="figures/normal_model.jpg" alt="texture score maps and score histograms" loading="lazy"></figure>
+    <div class="tblwrap">
+      <table class="tbl">
+        <thead><tr><th></th><th>clean images (unseen)</th><th>sonar in contaminated images</th><th>contamination</th></tr></thead>
+        <tbody>
+          <tr><td>median score</td><td>3.8</td><td>3.6</td><td>14.6</td></tr>
+          <tr><td>above T = 14.14</td><td>3.2 %</td><td>2.0 %</td><td>52.6 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note center">120 held-out clean images + 14 hand-labelled images · AUC (contamination vs sonar) = 0.90</p>
+
+    <h3 class="center" id="gtcheck">② Detection vs hand-labelled masks</h3>
+    <div class="tblwrap">
+      <table class="tbl">
+        <thead><tr><th></th><th>recall</th><th>false alarm</th><th>sonar in boxes flagged</th></tr></thead>
+        <tbody>
+          <tr><td>1-1 texture only</td><td>0.646</td><td>0.030</td><td>0.005</td></tr>
+          <tr><td>+ 1-2 colour</td><td>0.896</td><td>0.046</td><td>0.086</td></tr>
+          <tr class="best"><td>+ box check (final)</td><td>0.896</td><td>0.045</td><td>0.040</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note center">recall = share of the hand-labelled contamination in the mask · false alarm = share of the sonar
+      in the mask · mean over 14 images</p>
+    <div class="gt-wrap">
+      <div class="card fig">
+        <div class="cols three">
+          <div class="col"><h4 class="ttl">Original</h4><canvas id="g-org" class="cv"></canvas></div>
+          <div class="col"><h4 class="ttl red" id="g-t1">Detection</h4><canvas id="g-det" class="cv"></canvas></div>
+          <div class="col"><h4 class="ttl blue">Restoration</h4><canvas id="g-res" class="cv"></canvas></div>
+        </div>
+        <div class="seg-row">
+          <span class="seg-lab">middle panel</span>
+          <div class="seg" role="radiogroup" aria-label="middle panel" id="g-mode">
+            <button type="button" role="radio" aria-checked="true" data-m="det">detection</button>
+            <button type="button" role="radio" aria-checked="false" data-m="gt">ground truth</button>
+            <button type="button" role="radio" aria-checked="false" data-m="cmp">detection vs ground truth</button>
+          </div>
+        </div>
+        <p class="cap center" id="g-cap"></p>
+      </div>
+      <div class="card gt-side">
+        <div class="gt-sum" id="g-sum"></div>
+        <table class="gt-tab" id="g-tab"><thead><tr><th>image</th><th>recall</th><th>false alarm</th></tr></thead><tbody></tbody></table>
+        <p class="gt-note">click a row to show the image</p>
+      </div>
+    </div>
+
+    <h3 class="center">③ Downstream: is the cleaned data worth more for training?</h3>
+    <figure class="figimg"><img src="figures/downstream.jpg" alt="downstream experiment: three training sets, YOLO11l, AI4Shipwrecks test" loading="lazy"></figure>
+    <p class="sub center">YOLO11l (COCO-pretrained), 640 px, batch 16, 60 epochs, 5 seeds; one model per training set.
+      The sets differ only in their ship images; each holds 734 AI4Shipwrecks seabed tiles, of which 367 carry our
+      pasted wrecks in Cleaned + Synthesis. Test: 123 real AI4Shipwrecks survey images (137 wrecks) never seen in
+      training, mAP50.</p>
+    <div class="sets">
+      <figure><img src="figures/set_contaminated.jpg" alt="contaminated ship images" loading="lazy"><figcaption><b>Contaminated</b> · 367 ship images + 734 empty tiles</figcaption></figure>
+      <figure><img src="figures/set_cleaned.jpg" alt="cleaned ship images" loading="lazy"><figcaption><b>Cleaned</b> · 349 ship images + 734 empty tiles</figcaption></figure>
+      <figure><img src="figures/set_synthesis.jpg" alt="synthetic tiles" loading="lazy"><figcaption><b>Cleaned + Synthesis</b> · 349 ship images + 367 empty + 367 synthetic tiles</figcaption></figure>
+    </div>
+    <div class="tblwrap">
+      <table class="tbl">
+        <thead><tr><th>seed</th><th>Contaminated</th><th>Cleaned</th><th>Cleaned + Synthesis</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0.174</td><td>0.348</td><td>0.319</td></tr>
+          <tr><td>1</td><td>0.176</td><td>0.223</td><td>0.337</td></tr>
+          <tr><td>2</td><td>0.241</td><td>0.267</td><td>0.366</td></tr>
+          <tr><td>3448</td><td>0.220</td><td>0.347</td><td>0.404</td></tr>
+          <tr><td>3533</td><td>0.280</td><td>0.307</td><td>0.487</td></tr>
+          <tr class="best"><td>mean ± std</td><td>0.218 ± 0.045</td><td>0.298 ± 0.054</td><td>0.383 ± 0.067</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note center">mAP50 on the 123 AI4Shipwrecks test images · cleaning alone +37 % (5 / 5 seeds) · with
+      synthesis +76 % (5 / 5 seeds over Contaminated, 4 / 5 over Cleaned)</p>
+  </section>
+
+  <section id="details" class="wide">
+    <h2 class="center">Implementation details</h2>
+    <p class="sub center">All images are resized so that the long side is 640 px before detection and restoration.</p>
+    <div class="params">
+      <div class="card pcard">
+        <h4>1-1 Texture anomaly</h4>
+        <table>
+          <tr><td>features (14)</td><td>local std of luminance (3, 7, 15 px) · flatness: share of the 8 neighbours with the same colour (± 2.5 / 255) and its 7, 15 px means · structure-tensor coherence (σ = 1, 2) · |∂L/∂y| over 31 × 1, |∂L/∂x| over 1 × 31 · distance to border / min(H, W) · top-hat (5 × 5 ellipse) · Hessian line response (σ = 1) · 7 px mean luminance</td></tr>
+          <tr><td>transform</td><td>log(1 + 50x) on std, edge, top-hat and line features; standardised on clean pixels</td></tr>
+          <tr><td>training data</td><td>1,384 clean images from 7 public SSS datasets, 2,000 px each (2.77 M px); 1 M px for fitting</td></tr>
+          <tr><td>GMM</td><td>K = 32, full covariance, reg 10⁻⁴, 5 k-means inits, ≤ 300 EM iterations, seed 0</td></tr>
+          <tr><td>score</td><td>−log p(x), 3 × 3 mean</td></tr>
+          <tr><td>threshold</td><td>T = 14.14: 5 % of the pixels of 120 clean calibration images flagged after clean-up (bisection)</td></tr>
+          <tr><td>clean-up</td><td>drop pieces &lt; 32 px, widen by 2 px; boxes excluded</td></tr>
+        </table>
+      </div>
+      <div class="card pcard">
+        <h4>1-2 Colour anomaly</h4>
+        <table>
+          <tr><td>input</td><td>distinct 8-bit RGB colours of the pixels 1-1 left, weighted by pixel count</td></tr>
+          <tr><td>DBSCAN</td><td>ε = 10 (RGB, 0–255), min. weight = 0.1 % of the remaining pixels</td></tr>
+          <tr><td>sonar</td><td>largest cluster ∪ cluster of the darkest colour</td></tr>
+          <tr><td>clean-up</td><td>drop pieces &lt; 32 px, widen by 2 px</td></tr>
+          <tr><td>box check</td><td>if ≥ 20 % of the box pixels are flagged, colour flags inside the boxes are dropped</td></tr>
+        </table>
+      </div>
+      <div class="card pcard">
+        <h4>② Restoration</h4>
+        <table>
+          <tr><td>border crop</td><td>peel border lines while their mask share exceeds 0.5 (cumulative gain); min. side 64 px; never cuts a box</td></tr>
+          <tr><td>sources</td><td>9 × 9 patches with no hole, box or texture-anomaly pixel; 18,000 drawn at random</td></tr>
+          <tr><td>fill order</td><td>hole front, highest mean confidence of the 9 × 9 window first</td></tr>
+          <tr><td>cost</td><td>mean squared colour difference + 0.02 Δx² + 10⁻³ (s̄ / T)²</td></tr>
+          <tr><td>critic</td><td>re-detect; still-flagged fill is re-filled from a new draw; the version with the lower mean score is kept</td></tr>
+          <tr><td>fallback</td><td>Telea inpainting (radius 5) when no clean source patch exists</td></tr>
+        </table>
+      </div>
+      <div class="card pcard">
+        <h4>③ Segmentation</h4>
+        <table>
+          <tr><td>echo strength</td><td>projection of each colour onto the best of 26 colour curves (max. likelihood on a 384 px copy)</td></tr>
+          <tr><td>chip</td><td>box + 30 % margin; ring outside the box = seabed</td></tr>
+          <tr><td>seabed model</td><td>GMM, 2 full-covariance components on (Gaussian σ = 1 echo, 5 × 5 local std)</td></tr>
+          <tr><td>not seabed</td><td>log-likelihood &lt; 2nd percentile of the ring; close 5 × 5; keep pieces touching the box; fill holes</td></tr>
+          <tr><td>shadow extension</td><td>pixels &lt; 0.45 × seabed median, ≤ 2 × the mask area, &lt; 15 % on the chip border</td></tr>
+          <tr><td>matte</td><td>Gaussian blur σ = 2 px</td></tr>
+          <tr><td>quality gate</td><td>cover ≥ 12 % of the box, leak ≤ 35 %, largest piece ≥ 50 %</td></tr>
+        </table>
+      </div>
+      <div class="card pcard">
+        <h4>Synthesis</h4>
+        <table>
+          <tr><td>background</td><td>864 × 864 tiles of AI4Shipwrecks seabed-only surveys (≥ 30 % sonar area)</td></tr>
+          <tr><td>placement</td><td>1 target per tile, 2 with p = 0.25; size × U(0.75, 1.25); shadow turned to the tile's side; no overlap; with p = 0.15 the first target is cut by a tile edge</td></tr>
+          <tr><td>rendering</td><td>echo level and gamma matched to the local seabed; speckle synthesised per scale (f = 1–6) from 40 seabed surveys (8 px blocks, step 6, PCA 24, 32-NN, 150k entries)</td></tr>
+          <tr><td>labels</td><td>box kept if ≥ 40 % of it lies inside the tile</td></tr>
+          <tr><td>seed</td><td>20261129</td></tr>
+        </table>
+      </div>
+      <div class="card pcard">
+        <h4>Detector training</h4>
+        <table>
+          <tr><td>model</td><td>YOLO11l, COCO-pretrained (Ultralytics)</td></tr>
+          <tr><td>schedule</td><td>60 epochs, image size 640, batch 16, default augmentation, deterministic</td></tr>
+          <tr><td>seeds</td><td>0, 1, 2, 3448, 3533</td></tr>
+          <tr><td>checkpoint</td><td>best on validation: 370 tiles (864 px) from 37 AI4Shipwrecks images of held-out wrecks (wreck-level split, 20 %, seed 11)</td></tr>
+          <tr><td>test</td><td>123 whole AI4Shipwrecks images, 137 wreck boxes (√(wh) ≥ 157.6 px), mAP50</td></tr>
+          <tr><td>seabed tiles</td><td>734 tiles (864 px) of seabed-only AI4Shipwrecks images: 367 random + the 367 synthesis backgrounds without targets</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="prose">
+    <h2>Data</h2>
+    <p>Of 7,742 images collected from 9 public SSS datasets, 1,552 are contaminated. We release the <b>367
+      contaminated images with shipwreck box labels</b>, the ones used for detector training, as original / detection /
+      cleaned comparisons:</p>
+    <ul>
+      <li><code>data/contaminated/</code>: the 367 images as published (long side 640 px) with YOLO box labels</li>
+      <li><code>data/detection/</code>: the contamination mask of each image</li>
+      <li><code>data/cleaned/</code>: 349 restored images with their shifted labels (18 images the system cannot clean well are left out)</li>
+    </ul>
+    <p>The remaining 1,185 contaminated images (without shipwreck labels), the synthetic tiles and the AI4Shipwrecks
+      test data are not included. See the <a href="https://github.com/JungtaeKim02/sss-image-refinement">repository</a>
+      for the code to clean images, build the training sets and train the detectors.</p>
+  </section>
+
+  <section id="cite" class="prose">
+    <h2>Cite</h2>
+    <pre><code>@misc{cleaningsss2026,
+  title  = {Cleaning Side-Scan Sonar: Unsupervised Contamination Detection
+            and Restoration for Side-Scan Sonar},
+  author = {김정태 and 송준한 and 이도연},
+  year   = {2026},
+  note   = {Machine Learning 2026 Fall, term project},
+  url    = {https://github.com/JungtaeKim02/sss-image-refinement}
+}</code></pre>
+  </section>
+</main>
+<footer>
+  <p>Example images come from public SSS datasets (e.g. SeabedObjects-KLSG, SCTD, AI4Shipwrecks); all rights remain
+    with their authors.</p>
+</footer>
+</body>
+</html>

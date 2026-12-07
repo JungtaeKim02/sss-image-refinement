@@ -1,0 +1,1 @@
+{"name": "802", "id": 802, "dataset": "AquaScan-1K", "w": 640, "h": 360, "boxes": [[155.2, 68.6, 163.8, 76.5]], "crop": [0, 360, 0, 640], "recall": 0.9896, "false_alarm": 0.0266, "box_sonar_flagged": 0.0, "gt_share": 0.0443, "flagged": 0.0692, "box_reset": false, "filled": 0.0692, "cropped": 0.0}

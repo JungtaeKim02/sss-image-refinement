@@ -1,0 +1,7342 @@
+[
+ {
+  "id": 1100,
+  "source_dataset": "SCTD",
+  "source_file": "000142.jpg",
+  "source_size": [
+   640,
+   480
+  ],
+  "size": [
+   640,
+   480
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   480,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1101,
+  "source_dataset": "SCTD",
+  "source_file": "000145.jpg",
+  "source_size": [
+   491,
+   275
+  ],
+  "size": [
+   491,
+   275
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   275,
+   0,
+   491
+  ]
+ },
+ {
+  "id": 1102,
+  "source_dataset": "SCTD",
+  "source_file": "000155.jpg",
+  "source_size": [
+   929,
+   600
+  ],
+  "size": [
+   640,
+   413
+  ],
+  "cleaned": true,
+  "crop": [
+   9,
+   413,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1103,
+  "source_dataset": "SCTD",
+  "source_file": "000164.jpg",
+  "source_size": [
+   539,
+   544
+  ],
+  "size": [
+   539,
+   544
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   544,
+   0,
+   539
+  ]
+ },
+ {
+  "id": 1104,
+  "source_dataset": "SCTD",
+  "source_file": "000168.jpg",
+  "source_size": [
+   956,
+   375
+  ],
+  "size": [
+   640,
+   251
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   251,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1105,
+  "source_dataset": "SCTD",
+  "source_file": "000177.jpg",
+  "source_size": [
+   814,
+   683
+  ],
+  "size": [
+   640,
+   537
+  ],
+  "cleaned": true,
+  "crop": [
+   19,
+   537,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1106,
+  "source_dataset": "SCTD",
+  "source_file": "000189.jpg",
+  "source_size": [
+   473,
+   373
+  ],
+  "size": [
+   473,
+   373
+  ],
+  "cleaned": true,
+  "crop": [
+   7,
+   368,
+   12,
+   473
+  ]
+ },
+ {
+  "id": 1107,
+  "source_dataset": "SCTD",
+  "source_file": "000192.jpg",
+  "source_size": [
+   702,
+   468
+  ],
+  "size": [
+   640,
+   427
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   427,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1108,
+  "source_dataset": "SCTD",
+  "source_file": "000193.jpg",
+  "source_size": [
+   790,
+   388
+  ],
+  "size": [
+   640,
+   314
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   314,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1109,
+  "source_dataset": "SCTD",
+  "source_file": "000195.jpg",
+  "source_size": [
+   520,
+   324
+  ],
+  "size": [
+   520,
+   324
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   324,
+   0,
+   520
+  ]
+ },
+ {
+  "id": 1110,
+  "source_dataset": "SCTD",
+  "source_file": "000200.jpg",
+  "source_size": [
+   600,
+   323
+  ],
+  "size": [
+   600,
+   323
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   323,
+   0,
+   569
+  ]
+ },
+ {
+  "id": 1111,
+  "source_dataset": "SCTD",
+  "source_file": "000206.jpg",
+  "source_size": [
+   981,
+   1045
+  ],
+  "size": [
+   601,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   601
+  ]
+ },
+ {
+  "id": 1112,
+  "source_dataset": "SCTD",
+  "source_file": "000211.jpg",
+  "source_size": [
+   375,
+   292
+  ],
+  "size": [
+   375,
+   292
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   292,
+   0,
+   375
+  ]
+ },
+ {
+  "id": 1113,
+  "source_dataset": "SCTD",
+  "source_file": "000218.jpg",
+  "source_size": [
+   285,
+   177
+  ],
+  "size": [
+   285,
+   177
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   171,
+   0,
+   285
+  ]
+ },
+ {
+  "id": 1114,
+  "source_dataset": "SCTD",
+  "source_file": "000219.jpg",
+  "source_size": [
+   300,
+   168
+  ],
+  "size": [
+   300,
+   168
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   168,
+   0,
+   300
+  ]
+ },
+ {
+  "id": 1115,
+  "source_dataset": "SCTD",
+  "source_file": "000220.jpg",
+  "source_size": [
+   266,
+   189
+  ],
+  "size": [
+   266,
+   189
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   189,
+   0,
+   266
+  ]
+ },
+ {
+  "id": 1116,
+  "source_dataset": "SCTD",
+  "source_file": "000221.jpg",
+  "source_size": [
+   286,
+   176
+  ],
+  "size": [
+   286,
+   176
+  ],
+  "cleaned": true,
+  "crop": [
+   11,
+   176,
+   0,
+   286
+  ]
+ },
+ {
+  "id": 1117,
+  "source_dataset": "SCTD",
+  "source_file": "000223.jpg",
+  "source_size": [
+   279,
+   180
+  ],
+  "size": [
+   279,
+   180
+  ],
+  "cleaned": true,
+  "crop": [
+   6,
+   180,
+   0,
+   279
+  ]
+ },
+ {
+  "id": 1118,
+  "source_dataset": "SCTD",
+  "source_file": "000227.jpg",
+  "source_size": [
+   263,
+   191
+  ],
+  "size": [
+   263,
+   191
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   191,
+   0,
+   263
+  ]
+ },
+ {
+  "id": 1119,
+  "source_dataset": "SCTD",
+  "source_file": "000232.jpg",
+  "source_size": [
+   174,
+   290
+  ],
+  "size": [
+   174,
+   290
+  ],
+  "cleaned": true,
+  "crop": [
+   14,
+   290,
+   0,
+   174
+  ]
+ },
+ {
+  "id": 1120,
+  "source_dataset": "SCTD",
+  "source_file": "000241.jpg",
+  "source_size": [
+   300,
+   168
+  ],
+  "size": [
+   300,
+   168
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   153,
+   0,
+   300
+  ]
+ },
+ {
+  "id": 1121,
+  "source_dataset": "SCTD",
+  "source_file": "000247.jpg",
+  "source_size": [
+   300,
+   168
+  ],
+  "size": [
+   300,
+   168
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   168,
+   0,
+   300
+  ]
+ },
+ {
+  "id": 1122,
+  "source_dataset": "SCTD",
+  "source_file": "000256.jpg",
+  "source_size": [
+   321,
+   157
+  ],
+  "size": [
+   321,
+   157
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   157,
+   0,
+   321
+  ]
+ },
+ {
+  "id": 1123,
+  "source_dataset": "SCTD",
+  "source_file": "000258.jpg",
+  "source_size": [
+   259,
+   194
+  ],
+  "size": [
+   259,
+   194
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   194,
+   0,
+   259
+  ]
+ },
+ {
+  "id": 1124,
+  "source_dataset": "SCTD",
+  "source_file": "000261.jpg",
+  "source_size": [
+   275,
+   183
+  ],
+  "size": [
+   275,
+   183
+  ],
+  "cleaned": true,
+  "crop": [
+   34,
+   173,
+   0,
+   275
+  ]
+ },
+ {
+  "id": 1125,
+  "source_dataset": "SCTD",
+  "source_file": "000262.jpg",
+  "source_size": [
+   212,
+   238
+  ],
+  "size": [
+   212,
+   238
+  ],
+  "cleaned": true,
+  "crop": [
+   12,
+   228,
+   13,
+   206
+  ]
+ },
+ {
+  "id": 1126,
+  "source_dataset": "SCTD",
+  "source_file": "000279.jpg",
+  "source_size": [
+   292,
+   172
+  ],
+  "size": [
+   292,
+   172
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   172,
+   0,
+   292
+  ]
+ },
+ {
+  "id": 1127,
+  "source_dataset": "SCTD",
+  "source_file": "000285.jpg",
+  "source_size": [
+   218,
+   232
+  ],
+  "size": [
+   218,
+   232
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   232,
+   0,
+   218
+  ]
+ },
+ {
+  "id": 1128,
+  "source_dataset": "SCTD",
+  "source_file": "000288.jpg",
+  "source_size": [
+   249,
+   202
+  ],
+  "size": [
+   249,
+   202
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   202,
+   0,
+   249
+  ]
+ },
+ {
+  "id": 1129,
+  "source_dataset": "SCTD",
+  "source_file": "000290.jpg",
+  "source_size": [
+   281,
+   179
+  ],
+  "size": [
+   281,
+   179
+  ],
+  "cleaned": true,
+  "crop": [
+   22,
+   179,
+   0,
+   281
+  ]
+ },
+ {
+  "id": 1130,
+  "source_dataset": "SCTD",
+  "source_file": "000291.jpg",
+  "source_size": [
+   304,
+   166
+  ],
+  "size": [
+   304,
+   166
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   166,
+   0,
+   304
+  ]
+ },
+ {
+  "id": 1131,
+  "source_dataset": "SCTD",
+  "source_file": "000292.jpg",
+  "source_size": [
+   204,
+   247
+  ],
+  "size": [
+   204,
+   247
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   247,
+   0,
+   204
+  ]
+ },
+ {
+  "id": 1132,
+  "source_dataset": "SCTD",
+  "source_file": "000298.jpg",
+  "source_size": [
+   600,
+   450
+  ],
+  "size": [
+   600,
+   450
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   450,
+   0,
+   600
+  ]
+ },
+ {
+  "id": 1133,
+  "source_dataset": "SCTD",
+  "source_file": "000308.jpg",
+  "source_size": [
+   850,
+   464
+  ],
+  "size": [
+   640,
+   349
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   349,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1134,
+  "source_dataset": "SCTD",
+  "source_file": "000313.jpg",
+  "source_size": [
+   1024,
+   576
+  ],
+  "size": [
+   640,
+   360
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   360,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1135,
+  "source_dataset": "SCTD",
+  "source_file": "000314.jpg",
+  "source_size": [
+   1001,
+   631
+  ],
+  "size": [
+   640,
+   403
+  ],
+  "cleaned": true,
+  "crop": [
+   12,
+   403,
+   0,
+   622
+  ]
+ },
+ {
+  "id": 1136,
+  "source_dataset": "SCTD",
+  "source_file": "000324.jpg",
+  "source_size": [
+   800,
+   852
+  ],
+  "size": [
+   601,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   601
+  ]
+ },
+ {
+  "id": 1137,
+  "source_dataset": "SCTD",
+  "source_file": "000333.jpg",
+  "source_size": [
+   512,
+   280
+  ],
+  "size": [
+   512,
+   280
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   280,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1138,
+  "source_dataset": "SCTD",
+  "source_file": "000341.jpg",
+  "source_size": [
+   402,
+   250
+  ],
+  "size": [
+   402,
+   250
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   246,
+   0,
+   402
+  ]
+ },
+ {
+  "id": 1139,
+  "source_dataset": "SCTD",
+  "source_file": "000342.jpg",
+  "source_size": [
+   512,
+   249
+  ],
+  "size": [
+   512,
+   249
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   249,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1140,
+  "source_dataset": "SCTD",
+  "source_file": "000367.jpg",
+  "source_size": [
+   1024,
+   576
+  ],
+  "size": [
+   640,
+   360
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   360,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1141,
+  "source_dataset": "SCTD",
+  "source_file": "000381.jpg",
+  "source_size": [
+   803,
+   810
+  ],
+  "size": [
+   634,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   634
+  ]
+ },
+ {
+  "id": 1142,
+  "source_dataset": "SCTD",
+  "source_file": "000382.jpg",
+  "source_size": [
+   687,
+   743
+  ],
+  "size": [
+   592,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   592
+  ]
+ },
+ {
+  "id": 1143,
+  "source_dataset": "SCTD",
+  "source_file": "000413.jpg",
+  "source_size": [
+   435,
+   536
+  ],
+  "size": [
+   435,
+   536
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   536,
+   0,
+   435
+  ]
+ },
+ {
+  "id": 1144,
+  "source_dataset": "SCTD",
+  "source_file": "000417.jpg",
+  "source_size": [
+   776,
+   766
+  ],
+  "size": [
+   640,
+   632
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   632,
+   0,
+   624
+  ]
+ },
+ {
+  "id": 1145,
+  "source_dataset": "SCTD",
+  "source_file": "000431.jpg",
+  "source_size": [
+   351,
+   597
+  ],
+  "size": [
+   351,
+   597
+  ],
+  "cleaned": false,
+  "crop": [
+   6,
+   591,
+   55,
+   345
+  ]
+ },
+ {
+  "id": 1146,
+  "source_dataset": "SCTD",
+  "source_file": "000432.jpg",
+  "source_size": [
+   579,
+   715
+  ],
+  "size": [
+   518,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   518
+  ]
+ },
+ {
+  "id": 1147,
+  "source_dataset": "SCTD",
+  "source_file": "000433.jpg",
+  "source_size": [
+   1098,
+   668
+  ],
+  "size": [
+   640,
+   389
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   389,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1148,
+  "source_dataset": "SCTD",
+  "source_file": "000463.jpg",
+  "source_size": [
+   502,
+   766
+  ],
+  "size": [
+   419,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   409
+  ]
+ },
+ {
+  "id": 1149,
+  "source_dataset": "SCTD",
+  "source_file": "000493.jpg",
+  "source_size": [
+   388,
+   565
+  ],
+  "size": [
+   388,
+   565
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   565,
+   0,
+   388
+  ]
+ },
+ {
+  "id": 1150,
+  "source_dataset": "SCTD",
+  "source_file": "000496.jpg",
+  "source_size": [
+   345,
+   474
+  ],
+  "size": [
+   345,
+   474
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   474,
+   0,
+   345
+  ]
+ },
+ {
+  "id": 1198,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000235_jpg.rf.0437fd120925f5eb7c13b2508b7b1189.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1199,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000240_jpg.rf.f22e95fd245f1a7ec0f5637e34b298fa.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   625
+  ]
+ },
+ {
+  "id": 1200,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000245_jpg.rf.8b435b49b0a7df52d9b6312c39c221f8.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   613,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1201,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000256_jpg.rf.fcd2c4360185fb75279517ff6fb5b63a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1202,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000272_jpg.rf.0caa052f87c0e2f65a3b86f172bbc9ef.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   10,
+   640,
+   0,
+   609
+  ]
+ },
+ {
+  "id": 1203,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000276_jpg.rf.36ea31f7222c6bc6b2688bdbad48aab5.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1204,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000352_jpg.rf.b3c31b3420c694d31594c3fe8d85f745.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   631,
+   4,
+   637
+  ]
+ },
+ {
+  "id": 1205,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000382_jpg.rf.212ec29554384600221595d824fbf4be.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1206,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000388_jpg.rf.347bb71e490d6a2ec1775646b4ed7f64.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   609,
+   12,
+   640
+  ]
+ },
+ {
+  "id": 1207,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000403_jpg.rf.01d5e5309a10dd3c45f1a134527eeeac.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1208,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000420_jpg.rf.7deb9defe28fe81987805ced38e90f30.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   640,
+   10,
+   640
+  ]
+ },
+ {
+  "id": 1209,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000436_jpg.rf.0e115012d10040c027bb334ee668df55.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   16,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1210,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000480_jpg.rf.d057d96e986438498cbddf8c5e8debb2.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   9,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1211,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000505_jpg.rf.e5ba59b6324c9d0e7271fd89f7466414.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   68,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1212,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000506_jpg.rf.42ccef33acf5ed0e05342f03f68abb55.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1213,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000520_jpg.rf.05b56c4ef8bf9ea6a4d8f113719117e7.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   4,
+   636,
+   9,
+   637
+  ]
+ },
+ {
+  "id": 1214,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000545_jpg.rf.ffa559fd740044f7c642df1f65b6b176.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   608
+  ]
+ },
+ {
+  "id": 1215,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000599_jpg.rf.083e52b169f02c2f2576ba26b36bce21.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   15,
+   636,
+   16,
+   640
+  ]
+ },
+ {
+  "id": 1216,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000610_jpg.rf.f967713c9447158c55a431904214b987.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   16,
+   636,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1217,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000639_jpg.rf.b2a7ace0cd4eb343cc580162b8e3dc1e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1218,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000650_jpg.rf.e1ee2051848388fc25b297f69f8855c2.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   14,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1219,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000685_jpg.rf.fb12d1f32711d6de4911b649eae3d8d1.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   10,
+   612,
+   11,
+   400
+  ]
+ },
+ {
+  "id": 1220,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000686_jpg.rf.2607951aa62c8eae9a9ce7a12f59f21a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1250,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000226_jpg.rf.5bb9d7223f1e9b658d10a4a3ff3fc024.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   588,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1251,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000238_jpg.rf.955fcd52d281baf111b7900fb0d85131.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   637
+  ]
+ },
+ {
+  "id": 1252,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000239_jpg.rf.019ea986a1b48cbd34ba717d635df1f8.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1253,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000243_jpg.rf.5b62194ae8fd4535028ce0297255c039.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   610,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1254,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000244_jpg.rf.233cfdaceab4dc54e2d6b12aa073bf9e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   615,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1255,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000246_jpg.rf.5faefee23a93b0c9e722ee1e5ce6a78f.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1256,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000249_jpg.rf.11c739a3c2b969dbfe45e2d6a6fa26d8.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1257,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000250_jpg.rf.bcd5238123e74d8d026cbdef7a83f477.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   9,
+   640
+  ]
+ },
+ {
+  "id": 1258,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000251_jpg.rf.4ca79e4824890cce7ebe4ed6721b3481.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1259,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000252_jpg.rf.6b25aefdf659be3e42b068303a0226ea.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   52,
+   566,
+   0,
+   629
+  ]
+ },
+ {
+  "id": 1260,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000254_jpg.rf.f166f8e17d8cdbdcf9343ef71bb79bf5.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1261,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000257_jpg.rf.ba592ac37330403cb4582c7bdc9a4bb6.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1262,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000260_jpg.rf.1c4554e364f2b49b269fded823a217fd.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1263,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000262_jpg.rf.ed70d46eed76516451cdf975313593b4.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1264,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000265_jpg.rf.c1cddbf45432b117c9338d1d1843e5bd.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   21,
+   640,
+   9,
+   640
+  ]
+ },
+ {
+  "id": 1265,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000273_jpg.rf.ac8d71dc12fd6aa149d45c07a7fcf909.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   13,
+   640,
+   9,
+   640
+  ]
+ },
+ {
+  "id": 1266,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000275_jpg.rf.d451f241f98d0c0691f0754e394b2661.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   640,
+   21,
+   640
+  ]
+ },
+ {
+  "id": 1267,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000277_jpg.rf.fc8ec0508ed803abc202d4d568677f7a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   11,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1268,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000278_jpg.rf.e86684929ff9deeff5b8738b1e585515.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   625,
+   0,
+   623
+  ]
+ },
+ {
+  "id": 1269,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000280_jpg.rf.4f475661c8afeaea85e76db3ae038eda.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   14,
+   640
+  ]
+ },
+ {
+  "id": 1270,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000282_jpg.rf.50563ede6e91f6015cd22dc53cafb21a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   623,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1271,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000283_jpg.rf.be35bd15e43603396c93c23050211063.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1272,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000297_jpg.rf.dc6cff98bee9393cb6279c7596d0dd31.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1273,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000300_jpg.rf.918d97a8bb821b61d95472d41c0f9805.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1274,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000302_jpg.rf.01a986b44165800170bb20a039a79b84.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   39,
+   618,
+   3,
+   640
+  ]
+ },
+ {
+  "id": 1275,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000303_jpg.rf.73add71eb988ae01e9cb01a0a4b76d0b.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1276,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000311_jpg.rf.23c9731a6bcdbeb9445517d325ad4468.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1277,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000313_jpg.rf.1a3c12ab078e266fcdc17f017a565a21.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   25,
+   602,
+   60,
+   593
+  ]
+ },
+ {
+  "id": 1278,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000314_jpg.rf.88bf36cf940db0d16c68b49cceb985d7.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   638,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1279,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000315_jpg.rf.dfda861de5176175187aa0aeabf28d30.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1280,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000319_jpg.rf.004793f8f5702fbd156cc368f027d197.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1281,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000321_jpg.rf.e1d3e8a667f12aebaa7f05f47070da88.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1282,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000322_jpg.rf.fd4376592d9aeee0b766ffc51ded3219.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1283,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000325_jpg.rf.99683a36353b6c739dcc7ab6f0da6dd3.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   631,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1284,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000326_jpg.rf.6e16e5487dc225a67c0235ecc9a61454.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1285,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000329_jpg.rf.661d41b7008b8062ccdd1861c9ee0346.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   143,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1286,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000332_jpg.rf.297ba23eebf843e009fda79c960d5d09.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1287,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000333_jpg.rf.7b46a7c353000056e91b3a00a9e387a2.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   618,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1288,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000336_jpg.rf.f1ae97ba7140f7fb21f5cb9a637738a5.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   632,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1289,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000337_jpg.rf.fbb4cbfa2e767759317e3bafb6a15b2e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   621,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1290,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000340_jpg.rf.9c143ebbcdc5e0faa9cfa8d3ff02f9b4.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   631,
+   4,
+   637
+  ]
+ },
+ {
+  "id": 1291,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000343_jpg.rf.ff8f25d425a8d9c5bac71aa63dbcd080.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   630,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1292,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000344_jpg.rf.969a526548035733d85b5d4cb9e8ce58.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   631,
+   4,
+   637
+  ]
+ },
+ {
+  "id": 1293,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000345_jpg.rf.b53d303d0add13af06e7f9c0a61f9cad.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   630,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1294,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000347_jpg.rf.4ca96e2b86e05ee29299c2a2a545af86.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   629,
+   3,
+   630
+  ]
+ },
+ {
+  "id": 1295,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000348_jpg.rf.ea0a80b27f1891b54980d63c9e774460.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   631,
+   9,
+   637
+  ]
+ },
+ {
+  "id": 1296,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000349_jpg.rf.659274ee566d3c2782f9f3eb97b699df.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   631,
+   10,
+   631
+  ]
+ },
+ {
+  "id": 1297,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000350_jpg.rf.d2ce8985af313ccef51a317fc72ffd30.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1298,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000351_jpg.rf.7d064e03a3faed3c174cf5c00647cd90.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   9,
+   631,
+   4,
+   631
+  ]
+ },
+ {
+  "id": 1299,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000353_jpg.rf.d5562b4bb3b4c9800fe2c2427d56f918.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   44,
+   631,
+   4,
+   637
+  ]
+ },
+ {
+  "id": 1300,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000355_jpg.rf.dd7ef63d49f5a6b9776092b4710fe697.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   41,
+   631,
+   0,
+   632
+  ]
+ },
+ {
+  "id": 1301,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000358_jpg.rf.bde8ac0e03f8ed5b41e47085af9cc691.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   636,
+   0,
+   637
+  ]
+ },
+ {
+  "id": 1302,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000361_jpg.rf.aa23e078fa3e5078b89bde366f4ff8bc.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   50,
+   640,
+   0,
+   636
+  ]
+ },
+ {
+  "id": 1303,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000362_jpg.rf.ccbf15e05d76f7db5396b163aee6bc71.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   601,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1304,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000363_jpg.rf.68985ab89cd9481e177b615942c55936.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   3,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1305,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000364_jpg.rf.4c446342043bf91deb01f9103da21adf.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1306,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000365_jpg.rf.ed8aa2a99274506135dd1f9a004c2b2f.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   627,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1307,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000369_jpg.rf.f42ed40b75553b36d04778ea7fa2d1ca.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   629,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1308,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000370_jpg.rf.65b390e82fb765c4b79050995c3c890e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   636,
+   3,
+   631
+  ]
+ },
+ {
+  "id": 1309,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000371_jpg.rf.3eb1cc7ed62186cacb7352c1ebfbf3a5.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   630,
+   4,
+   636
+  ]
+ },
+ {
+  "id": 1310,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000372_jpg.rf.4aac41f6b24d66d1c9cea674210fb6ab.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   610,
+   20,
+   640
+  ]
+ },
+ {
+  "id": 1311,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000373_jpg.rf.b3e18684c99645511be3484465ea53fb.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   600,
+   16,
+   640
+  ]
+ },
+ {
+  "id": 1312,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000377_jpg.rf.a9c2c5d3d688f0d15c3e637c467f06d8.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   631,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1313,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000380_jpg.rf.d69e4853d42496805da6f4dc8c369abc.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1314,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000385_jpg.rf.a1f23f75c1e9392a0ad23ce85e632689.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1315,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000386_jpg.rf.9dda0c457d8b20ee6b7e4c3e19d86412.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1316,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000387_jpg.rf.f0b6638055ecb00c0454e28637090142.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1317,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000391_jpg.rf.748a8ad556e36ab5f1670712c5509c86.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1318,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000392_jpg.rf.dd461bdaa7a7045835fbd2f012512958.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   631,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1319,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000395_jpg.rf.f62090d4c5d774d6973cca9ba4aff2f1.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   43,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1320,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000397_jpg.rf.8e83b8e32ddcf1b5909a5abeb0054d20.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   24,
+   589,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1321,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000398_jpg.rf.4bab246c8f86d5ff1c05a0ab497e9780.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   19,
+   640,
+   4,
+   640
+  ]
+ },
+ {
+  "id": 1322,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000399_jpg.rf.2d4f06747408844dda45a45090394ebf.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   42,
+   631,
+   3,
+   636
+  ]
+ },
+ {
+  "id": 1323,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000400_jpg.rf.9f7e73770c78218b75d9921cdc4c2f4f.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   38,
+   632,
+   3,
+   636
+  ]
+ },
+ {
+  "id": 1324,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000401_jpg.rf.3ff138a6a4508f5e7f2ed022ec01ba66.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   630,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1325,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000404_jpg.rf.ba7acd195fbf33cdc3bd4c122ebe3844.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   38,
+   631,
+   3,
+   636
+  ]
+ },
+ {
+  "id": 1326,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000405_jpg.rf.2044943b9e27a00f5f7f6073e9ff0de3.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   630,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1327,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000406_jpg.rf.40356c64818395909cd4b924c29fedb5.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   42,
+   632,
+   3,
+   636
+  ]
+ },
+ {
+  "id": 1328,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000408_jpg.rf.edff1b2b5cf7f2722241791311de7aa8.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1329,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000412_jpg.rf.55a7b54da6de547daecaead03d8588b5.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   20,
+   640,
+   4,
+   640
+  ]
+ },
+ {
+  "id": 1330,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000413_jpg.rf.173bd1fbca020ce8ce61c3a170e50baf.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   34,
+   628,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1331,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000416_jpg.rf.4b510eb56f14ac3fb886880df42dfcf9.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1332,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000417_jpg.rf.b3fc1c6985c004661a2756e94e5aab20.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   11,
+   636,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1333,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000423_jpg.rf.c36a4c97c98dd0eeff41cd48e73f9984.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1334,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000424_jpg.rf.313d4e174c3d5318d44e1ca2f1f2988e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   10,
+   612,
+   11,
+   400
+  ]
+ },
+ {
+  "id": 1335,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000425_jpg.rf.cc62d8a34fe8c375d5400af6c57049d4.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   57,
+   640,
+   4,
+   640
+  ]
+ },
+ {
+  "id": 1336,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000426_jpg.rf.f29bea9394013e6c67a26423525c3de0.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   4,
+   603,
+   0,
+   405
+  ]
+ },
+ {
+  "id": 1337,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000428_jpg.rf.8bb78245c1856a500e55ad6bf768c9a1.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   23,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1338,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000429_jpg.rf.c149a815aef63434cd015d925357b3e5.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   55,
+   640,
+   0,
+   637
+  ]
+ },
+ {
+  "id": 1339,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000432_jpg.rf.95f6cd61dd5f6b76b48d61f2260cee8e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   18,
+   633,
+   104,
+   640
+  ]
+ },
+ {
+  "id": 1340,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000433_jpg.rf.5f8f0f7323c85b30a155f7aa58514829.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   15,
+   640,
+   70,
+   640
+  ]
+ },
+ {
+  "id": 1341,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000434_jpg.rf.6f0c4c11c2fe76324fc50ab878b9983c.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   17,
+   640,
+   116,
+   640
+  ]
+ },
+ {
+  "id": 1342,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000435_jpg.rf.d4b57c4d0072bace68d2124ea65046aa.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   16,
+   640,
+   0,
+   636
+  ]
+ },
+ {
+  "id": 1343,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000437_jpg.rf.1b179b5c12cf9386379d8487204288cd.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   35,
+   612,
+   3,
+   640
+  ]
+ },
+ {
+  "id": 1344,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000438_jpg.rf.ca3a15c0755a4f398c4f25b953f8d507.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1345,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000439_jpg.rf.e53990dd199320941222d1a149ebafb3.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   80,
+   621,
+   5,
+   640
+  ]
+ },
+ {
+  "id": 1346,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000442_jpg.rf.da9c4251ed28aafe33444b2831da1e8b.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1347,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000444_jpg.rf.2cd55be86cc999b4e6b5bedf56671ae6.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1348,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000452_jpg.rf.dc5c7e90e5ab0d51ae9e008a76742a27.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   4,
+   640
+  ]
+ },
+ {
+  "id": 1349,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000454_jpg.rf.b47ff2fae148b050321bddd6c4b07600.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1350,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000456_jpg.rf.8d90db55b9636a3805ef90cd82d6c8c1.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   20,
+   631,
+   10,
+   637
+  ]
+ },
+ {
+  "id": 1351,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000464_jpg.rf.284896a94b7e898a760c8e58791e6747.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1352,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000466_jpg.rf.38bf2c4ecb98499442d05e9e419630a6.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1353,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000471_jpg.rf.c9795e937de790896ff402cef5a0d239.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   81,
+   575,
+   129,
+   497
+  ]
+ },
+ {
+  "id": 1354,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000472_jpg.rf.85e5183b4b9560769e6b7b6111199451.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1355,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000473_jpg.rf.033c51d9b47c00ecc6dfc092f928b255.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   59,
+   640,
+   109,
+   640
+  ]
+ },
+ {
+  "id": 1356,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000474_jpg.rf.0075551c747a311a1a31dfa6e0af4924.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   20,
+   594,
+   14,
+   625
+  ]
+ },
+ {
+  "id": 1357,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000477_jpg.rf.f9220eba65a47c6f92664e26a89bcb61.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   73,
+   617,
+   4,
+   636
+  ]
+ },
+ {
+  "id": 1358,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000478_jpg.rf.287cbe57e89ec651218d033487ce1424.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   72,
+   621,
+   4,
+   636
+  ]
+ },
+ {
+  "id": 1359,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000481_jpg.rf.4b9acd7c2760fc60fb4224783d46ca58.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1360,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000482_jpg.rf.bd4a69b3dcee2c5fd418e13e2515be4f.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1361,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000484_jpg.rf.f8a656c3385571b7d5cbb75295547112.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1362,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000487_jpg.rf.abbf3aba98dc2fd544f1aadd53627938.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1363,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000494_jpg.rf.003ae907e91cd9722f6058fcf8acb3ad.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   24,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1364,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000502_jpg.rf.570da3c9ee0de0ff0ecc557df222af59.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   17,
+   625,
+   14,
+   626
+  ]
+ },
+ {
+  "id": 1365,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000508_jpg.rf.e3a65a520830c6ead35454325bdfc862.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1366,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000512_jpg.rf.b84f813eccf30da68cce6144c86cbd73.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1367,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000514_jpg.rf.feae2cc6aaacb349705f48b41233047a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1368,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000519_jpg.rf.51ff316328fd27e7eda6bc7700db095b.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1369,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000522_jpg.rf.5196e9592ccf37ccddcaf66e7d5b2a10.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   13,
+   637,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1370,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000524_jpg.rf.9f0acb8c8fbfc4f9317efc7cd9a0d1aa.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1371,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000527_jpg.rf.d4a1f1fa02058ea5f9e6d19a523e5118.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   15,
+   640,
+   0,
+   617
+  ]
+ },
+ {
+  "id": 1372,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000534_jpg.rf.f5f2df96bf5a7dd6be65a4b5ef9488a2.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1373,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000537_jpg.rf.525cf2f70679773cb7684ef23d3f60ed.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   15,
+   640,
+   0,
+   619
+  ]
+ },
+ {
+  "id": 1374,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000546_jpg.rf.a6486ada9b9b416c5e88d79ae1e69445.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1375,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000550_jpg.rf.f43c3a812b59035d010c77f824e16fd9.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   20,
+   593,
+   15,
+   624
+  ]
+ },
+ {
+  "id": 1376,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000577_jpg.rf.252ce415218d60f5ffedfec803698ba9.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1377,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000583_jpg.rf.234c34a8ceb7b5b6108ee41b312362d0.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   574,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1378,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000586_jpg.rf.6fe9062edb019bffb0266e25e233a01e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   67,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1379,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000593_jpg.rf.de462725ee7854d492185a8fe5144c55.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   34,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1380,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000596_jpg.rf.e5936cc419cce5adb7ee0c09501889c8.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   4,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1381,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000606_jpg.rf.1161b0f7dc5d3735b92a6552c27e7d59.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   55,
+   636,
+   0,
+   635
+  ]
+ },
+ {
+  "id": 1382,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000607_jpg.rf.db27de9637dd5d7a7768a08ae9531df1.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   83,
+   535,
+   4,
+   628
+  ]
+ },
+ {
+  "id": 1383,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000608_jpg.rf.c4153e5396c66408d0309f2793d52b89.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   631,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1384,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000609_jpg.rf.93dcaed7e6e0200e41a0021bfbacd449.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   22,
+   631,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1385,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000612_jpg.rf.02851226dbe429fefbfec0962caea53a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1386,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000614_jpg.rf.07d81837232b458b0def26e68bfa7b50.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   29,
+   544,
+   11,
+   640
+  ]
+ },
+ {
+  "id": 1387,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000615_jpg.rf.5de1288674fcb104cc25d8c98e9e53e6.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   35,
+   614,
+   3,
+   640
+  ]
+ },
+ {
+  "id": 1388,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000617_jpg.rf.df69114d6508a314d436a2f2fe9dd228.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1389,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000618_jpg.rf.2002395ba1d8b21561a76bbda8fe8d11.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   66,
+   627,
+   9,
+   640
+  ]
+ },
+ {
+  "id": 1390,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000619_jpg.rf.c8e0935500bbbc00e4735e47cd8dc8e7.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   10,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1391,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000624_jpg.rf.853f9fb258b8dd1699c82072fd0ae573.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1392,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000630_jpg.rf.0c79a1d7ffe3478f52262c4b0f6a3ac0.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   11,
+   533,
+   76,
+   546
+  ]
+ },
+ {
+  "id": 1393,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000631_jpg.rf.6d22ced3540da282d9f35dcae79949a0.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   48,
+   540,
+   43,
+   574
+  ]
+ },
+ {
+  "id": 1394,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000634_jpg.rf.e019898878421730012382248635ab05.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   64,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1395,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000636_jpg.rf.ef941c9298f814fdf4d98caf9160035a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1396,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000637_jpg.rf.e6cf4d370137b68b8c9d331a9279721d.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1397,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000638_jpg.rf.376e5fc4e4744f7cf04c4a7db97e8cd3.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1398,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000649_jpg.rf.d3eb7a5473b17c1610e4950c44bc32d8.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   22,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1399,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000653_jpg.rf.22cb78715ab6c6fe864794efa58405cb.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   613,
+   5,
+   640
+  ]
+ },
+ {
+  "id": 1400,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000655_jpg.rf.ebc09c8bebc00422bd5302e3cd4887bd.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   5,
+   634
+  ]
+ },
+ {
+  "id": 1401,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000656_jpg.rf.8bd0522e2da434d2b4195df09aa35b6e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   616,
+   5,
+   640
+  ]
+ },
+ {
+  "id": 1402,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000657_jpg.rf.3bdb2f5fbd9db5c982d6a5a66cbd4731.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   55,
+   558,
+   7,
+   634
+  ]
+ },
+ {
+  "id": 1403,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000661_jpg.rf.04a6628289639cfa0d383e4816711fa1.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1404,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000662_jpg.rf.c57d911d229d929de82d03d2de1be1e2.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   4,
+   635,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1405,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000663_jpg.rf.0a5f4d208f818a7642afb4f9eab8283d.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   577,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1406,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000664_jpg.rf.496d34f60e1ba60806688ceba85e6e34.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   63,
+   640,
+   16,
+   505
+  ]
+ },
+ {
+  "id": 1407,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000668_jpg.rf.04c52817a9b509a54c3408aac60e2493.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   441,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1408,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000673_jpg.rf.01be8d2d090546b323fb90c038ea3880.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   58,
+   640,
+   4,
+   640
+  ]
+ },
+ {
+  "id": 1409,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000674_jpg.rf.935caef88737a30ad4c5bfb65f64fe75.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1410,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000676_jpg.rf.b2dfcf69af38013f9e9ec377e0834eba.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   22,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1411,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000677_jpg.rf.ed9ad47a412326a54ef845bc342e2173.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   71,
+   341,
+   90,
+   624
+  ]
+ },
+ {
+  "id": 1412,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000679_jpg.rf.9b0d359a878087bd8ae94404ca22fb8a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   57,
+   640,
+   4,
+   640
+  ]
+ },
+ {
+  "id": 1413,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000680_jpg.rf.859db0414ed26708d5617d6f3593d003.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   5,
+   602,
+   0,
+   404
+  ]
+ },
+ {
+  "id": 1414,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000681_jpg.rf.c81c6497d45f96ac78c5506a7e3e8c44.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   11,
+   631,
+   4,
+   630
+  ]
+ },
+ {
+  "id": 1415,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000682_jpg.rf.9ea6f3d1bd21ee3efd8ad7654c957e0a.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   17,
+   640,
+   116,
+   640
+  ]
+ },
+ {
+  "id": 1416,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000683_jpg.rf.b179601e73613ebe535cc95f1ea3de55.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   70,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1417,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000684_jpg.rf.838ee980138e966a6ef1f38d8aac37d4.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1427,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000225_jpg.rf.3b0e73d0e39a3b3db62b7abac27aa14f.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   7,
+   623,
+   7,
+   629
+  ]
+ },
+ {
+  "id": 1428,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000227_jpg.rf.41d22509c106693d9d28e1a98e9792cd.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1429,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000233_jpg.rf.13f74a5f9920e8de77dcf6ce0a55766c.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1430,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000234_jpg.rf.d03392437c3a2b9d917333e901605e71.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   16,
+   640
+  ]
+ },
+ {
+  "id": 1431,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000248_jpg.rf.b26b833101cc7be79b357f0faae9d625.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   5,
+   640,
+   11,
+   640
+  ]
+ },
+ {
+  "id": 1432,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000253_jpg.rf.b01c6bf31461983988c07843e05a7d5c.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   9,
+   631,
+   11,
+   629
+  ]
+ },
+ {
+  "id": 1433,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000255_jpg.rf.0bfac372ffbb65eb49cd9f6c7b1dab7e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   5,
+   640
+  ]
+ },
+ {
+  "id": 1434,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000294_jpg.rf.70c8636e48aae4fb9aca63562a6d449e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1435,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000295_jpg.rf.31a8f21259abc368973034f1b913cf45.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1436,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000298_jpg.rf.67caf68a5f65cf21e8d0708069ae7867.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1437,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000316_jpg.rf.f711a907c27a15050caec26a2431fb43.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   43,
+   640
+  ]
+ },
+ {
+  "id": 1438,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000318_jpg.rf.db1460b1725b6fba7dd03d0efd2d04d0.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1439,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000324_jpg.rf.e058ed94b5be020e17f40532252ac5bc.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1440,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000338_jpg.rf.718cca3d0c1f077300b670a757a72334.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1441,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000341_jpg.rf.3937ff52d91a3ed597ccb77ccb92a967.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   631,
+   4,
+   637
+  ]
+ },
+ {
+  "id": 1442,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000356_jpg.rf.7f74a09e1da27d99fa9247e84d8b9470.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   45,
+   631,
+   0,
+   637
+  ]
+ },
+ {
+  "id": 1443,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000375_jpg.rf.d483765b982499ff385db069d82b6e78.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   630,
+   3,
+   637
+  ]
+ },
+ {
+  "id": 1444,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000402_jpg.rf.9c1ce694648eed443ade9a7110e0ffe7.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   46,
+   630,
+   4,
+   636
+  ]
+ },
+ {
+  "id": 1445,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000407_jpg.rf.0855cb2f8b4a583606768aa3c5def899.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1446,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000411_jpg.rf.408d749c4d88ad75995ab23b8b91e0c2.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   23,
+   626,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1447,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000419_jpg.rf.3e0ff4205ff0798d0ab29bbcaadc7373.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   21,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1448,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000421_jpg.rf.0e5d334e324788ccf77c74a4739e9bd6.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   55,
+   617,
+   0,
+   634
+  ]
+ },
+ {
+  "id": 1449,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000427_jpg.rf.f801587b1a384d5f12dd433282783c8c.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   31,
+   634,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1450,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000430_jpg.rf.48251e967569c2383b1f3c6f485fd17e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   33,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1451,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000431_jpg.rf.a3aa0109c59453fdb5c7a167e3718756.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   18,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1452,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000445_jpg.rf.ce01b83107e5b8711ecef47e55b97659.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1453,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000475_jpg.rf.9ec9a9949ee49b794aa2d30d52df96c6.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1454,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000479_jpg.rf.320c3faa2c6ecc40cee08d9566c51db1.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1455,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000489_jpg.rf.d14dd44b1a94f77c1d99d06577974e1e.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   13,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1456,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000497_jpg.rf.c3202ba2b447990c47e46a96310ab07f.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   52,
+   578,
+   11,
+   629
+  ]
+ },
+ {
+  "id": 1457,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000503_jpg.rf.6a9f7d8380ce2e07f5ca7f5c2604ecef.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   4,
+   631,
+   0,
+   635
+  ]
+ },
+ {
+  "id": 1458,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000504_jpg.rf.fdb71c2f998b17e8bcdce359fc40c3b9.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1459,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000562_jpg.rf.eb310ee848e995454c5c9d84b2c24ed4.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   55,
+   603,
+   24,
+   626
+  ]
+ },
+ {
+  "id": 1460,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000616_jpg.rf.a7407774ef24098281439571bbe0c6d0.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   70,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1461,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000665_jpg.rf.470b9b66e15cdb803197e3a7f4691768.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1462,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000667_jpg.rf.f7fd9871d310cbecfd4f91c35d73f32d.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   34,
+   640,
+   0,
+   631
+  ]
+ },
+ {
+  "id": 1463,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000675_jpg.rf.f3d6ccfc641ba93716c35a6a531b4781.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   21,
+   640,
+   0,
+   640
+  ]
+ },
+ {
+  "id": 1464,
+  "source_dataset": "SeabedObjects-KLSG",
+  "source_file": "000678_jpg.rf.a369300d71b66873315581454622784d.jpg",
+  "source_size": [
+   640,
+   640
+  ],
+  "size": [
+   640,
+   640
+  ],
+  "cleaned": true,
+  "crop": [
+   56,
+   618,
+   0,
+   636
+  ]
+ },
+ {
+  "id": 1465,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_13++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   509
+  ]
+ },
+ {
+  "id": 1466,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_15++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1467,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_16++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1468,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_162.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1469,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_179.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   13,
+   498
+  ]
+ },
+ {
+  "id": 1470,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_18++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   503,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1471,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_184.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1472,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_21++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1473,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_267.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1474,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_273.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1475,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_28++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   47,
+   476
+  ]
+ },
+ {
+  "id": 1476,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_3++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1477,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_32++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1479,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_342.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1480,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_351.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1481,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_357.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1482,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_370.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1483,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_382.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1484,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_386.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1485,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_408.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1486,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_410.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1487,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_412.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1488,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_413.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1489,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_414.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1490,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_415.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1491,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_419.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1492,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_420.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   11,
+   500,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1493,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_421.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1494,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_422.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   506
+  ]
+ },
+ {
+  "id": 1495,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_423.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1496,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_424.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1497,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_425.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1498,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_427.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1499,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_428.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1500,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_430.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1501,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_432.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1502,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_434.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1503,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_435.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1504,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_436.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1505,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_440.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1506,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_441.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1507,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_442.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1508,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_443.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1509,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_444.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1510,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_445.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1511,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_446.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1512,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_447.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1513,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_448.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1514,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_449.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1515,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_450.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1516,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_456.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1517,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_458.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1518,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_467.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   4,
+   512
+  ]
+ },
+ {
+  "id": 1519,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_470.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1520,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_476.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1521,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_483.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   13,
+   512
+  ]
+ },
+ {
+  "id": 1522,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_484.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1523,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_485.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1524,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_487.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1525,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_490.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   487
+  ]
+ },
+ {
+  "id": 1526,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_495.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1527,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_498.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1528,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_5++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1529,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_504.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1530,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_505.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1531,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_506.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1532,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_508.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1533,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_514.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1534,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_515.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   501,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1535,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_521.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1536,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_527.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   509
+  ]
+ },
+ {
+  "id": 1537,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_529.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1538,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_535.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1539,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_537.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1540,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_538.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1541,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_553.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1542,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_572.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   4,
+   507
+  ]
+ },
+ {
+  "id": 1543,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_593.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1544,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_597.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   11,
+   500,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1545,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_602.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": false,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1546,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_603.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1547,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_604.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1548,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_620.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1549,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_640.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1550,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_642.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1551,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_645.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ },
+ {
+  "id": 1552,
+  "source_dataset": "sssimages_targetreal",
+  "source_file": "ship_9++.jpg",
+  "source_size": [
+   512,
+   512
+  ],
+  "size": [
+   512,
+   512
+  ],
+  "cleaned": true,
+  "crop": [
+   0,
+   512,
+   0,
+   512
+  ]
+ }
+]

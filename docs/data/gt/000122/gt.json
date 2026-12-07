@@ -1,0 +1,1 @@
+{"name": "000122", "id": 1234, "dataset": "SeabedObjects-KLSG", "w": 640, "h": 640, "boxes": [[71.2, 365.5, 84.8, 399.5], [99.0, 421.0, 118.0, 450.0], [53.2, 386.8, 68.8, 424.2]], "crop": [99, 509, 12, 547], "recall": 0.9945, "false_alarm": 0.0356, "box_sonar_flagged": 0.0324, "gt_share": 0.447, "flagged": 0.4642, "box_reset": false, "filled": 0.0087, "cropped": 0.4645}

@@ -1,0 +1,1 @@
+{"name": "1193", "id": 1193, "dataset": "SCTD", "w": 420, "h": 640, "boxes": [[16.7, 28.8, 371.7, 578.7]], "crop": [9, 624, 0, 420], "recall": 0.9389, "false_alarm": 0.0348, "box_sonar_flagged": 0.0058, "gt_share": 0.0381, "flagged": 0.0692, "box_reset": false, "filled": 0.0457, "cropped": 0.0391}

@@ -1,0 +1,1 @@
+{"name": "926", "id": 926, "dataset": "AquaScan-1K", "w": 640, "h": 360, "boxes": [[465.5, 35.2, 520.2, 46.1]], "crop": [0, 325, 170, 640], "recall": 0.8905, "false_alarm": 0.089, "box_sonar_flagged": 0.0, "gt_share": 0.3024, "flagged": 0.3314, "box_reset": false, "filled": 0.0757, "cropped": 0.337}
