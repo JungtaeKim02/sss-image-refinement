@@ -2,8 +2,6 @@
 
 **Unsupervised Contamination Detection and Restoration for Side-Scan Sonar**
 
-김정태 · 송준한 · 이도연 (Team Cleaner) · Machine Learning 2026 Fall, term project
-
 Project page: https://jungtaekim02.github.io/sss-image-refinement/ (interactive walk-through of every step, source in `docs/`)
 
 ![overview](docs/figures/system.png)
